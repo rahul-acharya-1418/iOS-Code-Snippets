@@ -10,10 +10,6 @@ import UIKit
 class RegisterationViewController: UIViewController {
 
     override func viewDidLoad() {
-        super.viewDidLoad()
-
-        
+        super.viewDidLoad()   
     }
-    
-
 }

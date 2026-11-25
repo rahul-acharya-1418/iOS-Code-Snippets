@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Jeu-GG-Xo4">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
@@ -201,6 +201,42 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="xhJ-CU-Z5x" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="764" y="70"/>
+        </scene>
+        <!--Start View Controller Two-->
+        <scene sceneID="X6Y-LW-44F">
+            <objects>
+                <viewController storyboardIdentifier="StartViewControllerTwo" useStoryboardIdentifierAsRestorationIdentifier="YES" id="Jeu-GG-Xo4" customClass="StartViewControllerTwo" customModule="LoginDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="EDV-Zw-hNL">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="By signing up, you agree to our Terms &amp; Conditions. See how we use your data in our Privacy Policy. " textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="cKX-ip-jRx" customClass="AppTextview" customModule="LoginDemo" customModuleProvider="target">
+                                <rect key="frame" x="20" y="694" width="353" height="70"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="70" id="EYW-eg-MbY"/>
+                                </constraints>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                <dataDetectorType key="dataDetectorTypes" link="YES" flightNumber="YES"/>
+                            </textView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Kzd-ZS-KNQ"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Kzd-ZS-KNQ" firstAttribute="trailing" secondItem="cKX-ip-jRx" secondAttribute="trailing" constant="20" id="Xs2-jo-Nz8"/>
+                            <constraint firstItem="Kzd-ZS-KNQ" firstAttribute="bottom" secondItem="cKX-ip-jRx" secondAttribute="bottom" constant="20" id="Ywi-e3-lU7"/>
+                            <constraint firstItem="cKX-ip-jRx" firstAttribute="leading" secondItem="Kzd-ZS-KNQ" secondAttribute="leading" constant="20" id="cal-BC-B70"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="privacyTextView" destination="cKX-ip-jRx" id="p6o-4d-Pnh"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xg7-on-IlQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1523" y="70"/>
         </scene>
     </scenes>
     <resources>
