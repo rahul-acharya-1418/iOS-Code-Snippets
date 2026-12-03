@@ -4,7 +4,7 @@
 //
 //  Created by Rahul Acharya on 05/11/26.
 //
-
+import SafariServices
 import UIKit
 
 class LoginViewController: UIViewController {
@@ -47,7 +47,7 @@ class LoginViewController: UIViewController {
     
     private let loginButton: UIButton = {
         let button = UIButton()
-        button.setTitle("Login In", for: .normal)
+        button.setTitle("Log In", for: .normal)
         button.layer.masksToBounds = true
         button.layer.cornerRadius = Constants.cornerRadius
         button.backgroundColor = .systemBlue
@@ -127,7 +127,7 @@ class LoginViewController: UIViewController {
         )
         usernameEmailField.frame = CGRect(
             x: 25,
-            y: headerView.bottom + 10,
+            y: headerView.bottom + 40,
             width: view.width - 50,
             height: 52.0
         )
@@ -148,6 +148,18 @@ class LoginViewController: UIViewController {
             y: loginButton.bottom + 10,
             width: view.width - 50,
             height: 52.0
+        )
+        termsButton.frame = CGRect(
+            x: 10,
+            y: view.height-view.safeAreaInsets.bottom-100,
+            width: view.width - 20,
+            height: 50.0
+        )
+        privacyButton.frame = CGRect(
+            x: 10,
+            y: view.height-view.safeAreaInsets.bottom-50,
+            width: view.width - 20,
+            height: 50.0
         )
         configureHeaderView()
     }
@@ -186,10 +198,78 @@ class LoginViewController: UIViewController {
         view.addSubview(headerView)
     }
     
-    @objc private func didTapLoginButton() { }
-    @objc private func didTapTermsButton() { }
-    @objc private func didTapPrivacyButton() { }
-    @objc private func didTapCreateAccountButton() { }
+    @objc private func didTapLoginButton() {
+        passwordField.resignFirstResponder()
+        usernameEmailField.resignFirstResponder()
+        
+        guard let usernameEmail = usernameEmailField.text,
+              let password = passwordField.text,
+              !usernameEmail.isEmpty,
+              !password.isEmpty,
+              password.count >= 8 else {
+            return
+        }
+        var username: String?
+        var email: String?
+        if usernameEmail.contains("@"), usernameEmail.contains(".") {
+            // email
+            email = usernameEmail
+        } else {
+            // username
+            username = usernameEmail
+        }
+        // login funcationality
+        AuthManager.shared.loginUser(username: username, email: email, password: password) { [weak self] success in
+            guard let self else { return }
+            DispatchQueue.main.async {
+                if success {
+                    // user logged in
+                    self.dismiss(animated: true)
+                } else {
+                    // error occured
+                    let alert = UIAlertController(
+                        title: "Log In Error",
+                        message: "We were unable to log you in.",
+                        preferredStyle: .alert
+                    )
+                    alert.addAction(
+                        UIAlertAction(
+                            title: "Dismiss",
+                            style: .cancel,
+                            handler: nil
+                        )
+                    )
+                    self.present(alert, animated: true)
+                }
+            }
+        }
+    }
+    
+    @objc private func didTapTermsButton() {
+        guard let url = URL(string: "https://help.instagram.com/581066165581870") else {
+            return
+        }
+        let vc = SFSafariViewController(url: url)
+        present(vc, animated: true)
+    }
+    
+    @objc private func didTapPrivacyButton() {
+        guard let url = URL(string: "https://help.instagram.com/196883487377501") else {
+            return
+        }
+        let vc = SFSafariViewController(url: url)
+        present(vc, animated: true)
+    }
+    
+    @objc private func didTapCreateAccountButton() {
+        let vc = RegisterationViewController()
+        vc.title = "Create Account"
+        // TIPS:- show title when screen presnet using UINavigationController with rootViewController
+        present(
+            UINavigationController(rootViewController: vc),
+            animated: true
+        )
+    }
     
 }
 

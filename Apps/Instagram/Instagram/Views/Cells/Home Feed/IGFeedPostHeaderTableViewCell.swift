@@ -1,0 +1,13 @@
+//
+//  IGFeedPostHeaderTableViewCell.swift
+//  Instagram
+//
+//  Created by Rahul Acharya on 01/12/26.
+//
+
+import UIKit
+
+class IGFeedPostHeaderTableViewCell: UITableViewCell {
+
+
+}

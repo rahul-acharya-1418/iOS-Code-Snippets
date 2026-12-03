@@ -61,7 +61,7 @@
                                 </subviews>
                             </stackView>
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="l3X-uK-Zpc">
-                                <rect key="frame" x="20" y="289.33333333333331" width="353" height="419.99999999999994"/>
+                                <rect key="frame" x="20" y="289.33333333333326" width="353" height="510"/>
                                 <subviews>
                                     <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Email Address" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="j91-nY-D9D" customClass="AppTextField" customModule="LoginDemo" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="0.0" width="353" height="60"/>
@@ -79,18 +79,23 @@
                                             <userDefinedRuntimeAttribute type="boolean" keyPath="isPasswordTF" value="YES"/>
                                         </userDefinedRuntimeAttributes>
                                     </textField>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bgr-X9-wO4" customClass="AppButton" customModule="LoginDemo" customModuleProvider="target">
+                                    <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Zipcode" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ngU-fp-Zfy" customClass="ZipCodeAppTextField" customModule="LoginDemo" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="180" width="353" height="60"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" keyboardType="numberPad"/>
+                                    </textField>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bgr-X9-wO4" customClass="AppButton" customModule="LoginDemo" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="270.00000000000006" width="353" height="60"/>
                                         <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                         <state key="normal" title="Sign In"/>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MIS-uH-dsE" customClass="AppButton" customModule="LoginDemo" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="270.00000000000006" width="353" height="60"/>
+                                        <rect key="frame" x="0.0" y="360.00000000000006" width="353" height="60"/>
                                         <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                         <state key="normal" title="Don't have an account? Create Account"/>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wKT-qn-fP4" customClass="AppButton" customModule="LoginDemo" customModuleProvider="target">
-                                        <rect key="frame" x="0.0" y="360.00000000000006" width="353" height="60"/>
+                                        <rect key="frame" x="0.0" y="450.00000000000006" width="353" height="60"/>
                                         <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                         <state key="normal" title="Continue as Guest"/>
                                     </button>
@@ -114,6 +119,7 @@
                         <outlet property="login" destination="Bgr-X9-wO4" id="O1c-WM-n9y"/>
                         <outlet property="signUp" destination="MIS-uH-dsE" id="GTg-ux-uec"/>
                         <outlet property="titleLabel" destination="i46-Ex-JGK" id="6nX-0D-3nn"/>
+                        <outlet property="zipcode" destination="ngU-fp-Zfy" id="nfz-ay-CwD"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>

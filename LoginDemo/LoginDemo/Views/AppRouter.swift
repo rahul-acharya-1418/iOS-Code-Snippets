@@ -22,7 +22,9 @@ final class AppRouter {
     }
 
     static func setStartRoot() {
-        let viewController = AppStoryboard.main.instantiateViewController(StartViewController.self)
+        let viewController = AppStoryboard.main.instantiateViewController(ViewController.self)
+//        let viewController = AppStoryboard.main.instantiateViewController(StartViewController.self)
+//        let viewController = AppStoryboard.main.instantiateViewController(StartViewControllerTwo.self)
         let navigationController = UINavigationController(rootViewController: viewController)
         navigationController.isNavigationBarHidden = true
         window?.rootViewController = navigationController

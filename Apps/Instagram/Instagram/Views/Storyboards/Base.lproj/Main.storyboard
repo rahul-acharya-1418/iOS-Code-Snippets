@@ -16,7 +16,7 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                        <color key="selectedImageTintColor" systemColor="darkTextColor"/>
+                        <color key="selectedImageTintColor" systemColor="labelColor"/>
                     </tabBar>
                     <connections>
                         <segue destination="cdH-mB-UpS" kind="relationship" relationship="viewControllers" id="ekt-fb-XI6"/>
@@ -47,11 +47,11 @@
             </objects>
             <point key="canvasLocation" x="-1024" y="427"/>
         </scene>
-        <!--Item-->
+        <!--Navigation Controller-->
         <scene sceneID="mKw-sE-GZA">
             <objects>
                 <navigationController id="RQ1-DZ-6lU" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="Item" image="person" catalog="system" id="LwQ-3S-VfS"/>
+                    <tabBarItem key="tabBarItem" title="" image="person" catalog="system" id="LwQ-3S-VfS"/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="PbB-xW-qW8">
                         <rect key="frame" x="0.0" y="118" width="393" height="54"/>
                         <autoresizingMask key="autoresizingMask"/>
@@ -68,7 +68,7 @@
         <scene sceneID="mj0-2w-h1P">
             <objects>
                 <navigationController id="gG6-Km-ukd" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="" image="bell" catalog="system" id="wkT-wf-jPb"/>
+                    <tabBarItem key="tabBarItem" title="" image="heart" catalog="system" id="wkT-wf-jPb"/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="FRx-F0-Ndu">
                         <rect key="frame" x="0.0" y="118" width="393" height="54"/>
                         <autoresizingMask key="autoresizingMask"/>
@@ -85,7 +85,7 @@
         <scene sceneID="9LD-Cp-n48">
             <objects>
                 <navigationController id="XNo-GI-wni" sceneMemberID="viewController">
-                    <tabBarItem key="tabBarItem" title="" image="globe" catalog="system" id="lWT-0v-1tq"/>
+                    <tabBarItem key="tabBarItem" title="" image="magnifyingglass" catalog="system" id="lWT-0v-1tq"/>
                     <navigationBar key="navigationBar" contentMode="scaleToFill" id="U21-hx-xs6">
                         <rect key="frame" x="0.0" y="118" width="393" height="54"/>
                         <autoresizingMask key="autoresizingMask"/>
@@ -197,12 +197,12 @@
         </scene>
     </scenes>
     <resources>
-        <image name="bell" catalog="system" width="125" height="128"/>
-        <image name="globe" catalog="system" width="128" height="123"/>
+        <image name="heart" catalog="system" width="128" height="107"/>
         <image name="house" catalog="system" width="128" height="104"/>
+        <image name="magnifyingglass" catalog="system" width="128" height="117"/>
         <image name="person" catalog="system" width="128" height="121"/>
         <image name="plus" catalog="system" width="128" height="113"/>
-        <systemColor name="darkTextColor">
+        <systemColor name="labelColor">
             <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
         <systemColor name="systemBackgroundColor">

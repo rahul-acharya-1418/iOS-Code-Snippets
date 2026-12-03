@@ -35,7 +35,7 @@ final class AppLabel: UILabel {
             applySubDescriptionStyle()
         }
         
-        textColor = .charcoalBlack
+        textColor = .label
     }
     
     private func applyTitleStyle() {

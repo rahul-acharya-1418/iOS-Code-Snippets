@@ -7,7 +7,7 @@
 
 import UIKit
 
-final class AppTextField: UITextField {
+class AppTextField: UITextField {
 
     // MARK: - Constants
 
@@ -58,7 +58,7 @@ final class AppTextField: UITextField {
         layer.cornerRadius = Constants.cornerRadius
         layer.borderWidth = Constants.borderWidth
         layer.borderColor = UIColor.lightSilver.cgColor
-        backgroundColor = .white
+        backgroundColor = .systemBackground
 
         configurePasswordField()
     }
